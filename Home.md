@@ -1,0 +1,7 @@
+HI ROO
+
+I'M JAEOH
+
+HOW ARE YOU?
+
+I LOVE YOU
